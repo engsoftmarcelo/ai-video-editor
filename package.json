@@ -6,7 +6,10 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
+    "@remotion/captions": "4.0.518",
     "@remotion/cli": "4.0.518",
+    "@remotion/install-whisper-cpp": "4.0.518",
+    "@remotion/renderer": "4.0.518",
     "@remotion/tailwind-v4": "4.0.518",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -27,7 +30,19 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "transcribe": "tsx scripts/transcribe-whisper.ts",
+    "render": "tsx scripts/render.ts",
+    "render:tiktok": "tsx scripts/render.ts --platform tiktok",
+    "render:reels": "tsx scripts/render.ts --platform instagram",
+    "render:shorts": "tsx scripts/render.ts --platform shorts",
+    "pipeline": "python scripts/run-pipeline.py",
+    "ingest": "python scripts/ingest.py",
+    "analyze": "python scripts/analyze.py",
+    "generate-edl": "python scripts/generate-edl.py",
+    "process-video": "python scripts/process-video.py",
+    "qc": "python scripts/quality-control.py",
+    "gen-metadata": "python scripts/generate-metadata.py"
   },
   "sideEffects": [
     "*.css"

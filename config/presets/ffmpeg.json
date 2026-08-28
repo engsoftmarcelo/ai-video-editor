@@ -1,0 +1,97 @@
+{
+  "platforms": {
+    "tiktok": {
+      "name": "TikTok",
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30,
+      "codec": "libx264",
+      "crf": 20,
+      "preset": "medium",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioBitrateKbps": 160,
+      "maxBitrateKbps": 10000,
+      "maxFileSizeMb": 500,
+      "maxDurationSec": 180,
+      "safeZone": {
+        "top": 150,
+        "bottom": 320,
+        "left": 60,
+        "right": 120
+      },
+      "ffmpegExtraArgs": [
+        "-movflags", "+faststart",
+        "-brand", "mp42"
+      ]
+    },
+    "instagram": {
+      "name": "Instagram Reels",
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30,
+      "codec": "libx264",
+      "crf": 20,
+      "preset": "medium",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioBitrateKbps": 128,
+      "maxBitrateKbps": 8000,
+      "maxFileSizeMb": 100,
+      "maxDurationSec": 90,
+      "safeZone": {
+        "top": 210,
+        "bottom": 310,
+        "left": 42,
+        "right": 42
+      },
+      "ffmpegExtraArgs": [
+        "-movflags", "+faststart"
+      ]
+    },
+    "shorts": {
+      "name": "YouTube Shorts",
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30,
+      "codec": "libx264",
+      "crf": 18,
+      "preset": "medium",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioBitrateKbps": 192,
+      "maxBitrateKbps": 15000,
+      "maxFileSizeMb": 256,
+      "maxDurationSec": 60,
+      "safeZone": {
+        "top": 285,
+        "bottom": 285,
+        "left": 0,
+        "right": 0
+      },
+      "ffmpegExtraArgs": [
+        "-movflags", "+faststart"
+      ]
+    }
+  },
+  "audioNormalization": {
+    "integrated": -16,
+    "truePeak": -1.5,
+    "loudnessRange": 11,
+    "sampleRate": 44100
+  },
+  "silenceDetection": {
+    "noiseThresholdDb": -40,
+    "minimumDurationSec": 0.5
+  },
+  "intermediate": {
+    "codec": "libx264",
+    "crf": 18,
+    "preset": "fast",
+    "audioCodec": "aac",
+    "audioBitrateKbps": 192
+  }
+}

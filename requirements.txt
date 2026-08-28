@@ -1,0 +1,14 @@
+## Dependências Python do pipeline AI Video Editor
+## Instale com: pip install -r requirements.txt
+
+# Google Gemini API
+google-genai>=1.0.0
+
+# Validação de dados
+pydantic>=2.0.0
+
+# Variáveis de ambiente
+python-dotenv>=1.0.0
+
+# Utilitários (já na stdlib, mas listados para clareza)
+# pathlib, subprocess, json, logging, argparse — stdlib
